@@ -4,18 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Halaman Login</title>
-</head>
-<body style="text-align: center; background-color: aqua; ">
-    <div style ="display: inline-block; padding: 20px; border: 5px solid black; background-color: white; ">
-    <h1 style="font-family: 'Courier New', monospace;
-    border-style: double;">Login Form</h1>
-    <form action="/hasil" method="post">
-        <label style="font-family: 'Courier New', monospace;"> Nama: </label>
-        <input type="text" name="nama" placeholder="Masukkan Nama kamu">
-        <button type="submit" style="text-align: center;">Submit</button>
-    </form> 
-    </div>
 
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            font-family: 'Courier New', monospace;
+        }
+
+        .login-box {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+            width: 300px;
+            text-align: center;
+        }
+
+        .login-box h1 {
+            margin-bottom: 25px;
+            border-bottom: 3px double #000;
+            padding-bottom: 10px;
+        }
+
+        .login-box label {
+            display: block;
+            text-align: left;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 2px solid #ccc;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .login-box input:focus {
+            outline: none;
+            border-color: #0072ff;
+        }
+
+        .login-box button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0072ff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-box button:hover {
+            background-color: #005ecb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h1>Login Form</h1>
+        <form action="/hasil" method="post">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama kamu" required>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
 
 </body>
 </html>
